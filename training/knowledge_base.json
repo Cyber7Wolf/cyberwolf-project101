@@ -1,0 +1,260 @@
+{
+  "vulnerabilities": [
+    {
+      "id": "CVE-1999-0095",
+      "description": "The debug command in Sendmail is enabled, allowing attackers to execute commands as root.",
+      "severity": "UNKNOWN",
+      "score": 0,
+      "source": "NVD"
+    },
+    {
+      "id": "CVE-1999-0082",
+      "description": "CWD ~root command in ftpd allows root access.",
+      "severity": "UNKNOWN",
+      "score": 0,
+      "source": "NVD"
+    },
+    {
+      "id": "CVE-1999-1471",
+      "description": "Buffer overflow in passwd in BSD based operating systems 4.3 and earlier allows local users to gain root privileges by specifying a long shell or GECOS field.",
+      "severity": "UNKNOWN",
+      "score": 0,
+      "source": "NVD"
+    },
+    {
+      "id": "CVE-1999-1122",
+      "description": "Vulnerability in restore in SunOS 4.0.3 and earlier allows local users to gain privileges.",
+      "severity": "UNKNOWN",
+      "score": 0,
+      "source": "NVD"
+    },
+    {
+      "id": "CVE-1999-1467",
+      "description": "Vulnerability in rcp on SunOS 4.0.x allows remote attackers from trusted hosts to execute arbitrary commands as root, possibly related to the configuration of the nobody user.",
+      "severity": "UNKNOWN",
+      "score": 0,
+      "source": "NVD"
+    },
+    {
+      "id": "CVE-1999-1506",
+      "description": "Vulnerability in SMI Sendmail 4.0 and earlier, on SunOS up to 4.0.3, allows remote attackers to access user bin.",
+      "severity": "UNKNOWN",
+      "score": 0,
+      "source": "NVD"
+    },
+    {
+      "id": "CVE-1999-0084",
+      "description": "Certain NFS servers allow users to use mknod to gain privileges by creating a writable kmem device and setting the UID to 0.",
+      "severity": "HIGH",
+      "score": 8.4,
+      "source": "NVD"
+    },
+    {
+      "id": "CVE-2000-0388",
+      "description": "Buffer overflow in FreeBSD libmytinfo library allows local users to execute commands via a long TERMCAP environmental variable.",
+      "severity": "UNKNOWN",
+      "score": 0,
+      "source": "NVD"
+    },
+    {
+      "id": "CVE-1999-0209",
+      "description": "The SunView (SunTools) selection_svc facility allows remote users to read files.",
+      "severity": "UNKNOWN",
+      "score": 0,
+      "source": "NVD"
+    },
+    {
+      "id": "CVE-1999-1198",
+      "description": "BuildDisk program on NeXT systems before 2.0 does not prompt users for the root password, which allows local users to gain root privileges.",
+      "severity": "UNKNOWN",
+      "score": 0,
+      "source": "NVD"
+    },
+    {
+      "id": "CVE-1999-1391",
+      "description": "Vulnerability in NeXT 1.0a and 1.0 with publicly accessible printers allows local users to gain privileges via a combination of the npd program and weak directory permissions.",
+      "severity": "UNKNOWN",
+      "score": 0,
+      "source": "NVD"
+    },
+    {
+      "id": "CVE-1999-1392",
+      "description": "Vulnerability in restore0.9 installation script in NeXT 1.0a and 1.0 allows local users to gain root privileges.",
+      "severity": "UNKNOWN",
+      "score": 0,
+      "source": "NVD"
+    },
+    {
+      "id": "CVE-1999-1057",
+      "description": "VMS 4.0 through 5.3 allows local users to gain privileges via the ANALYZE/PROCESS_DUMP dcl command.",
+      "severity": "UNKNOWN",
+      "score": 0,
+      "source": "NVD"
+    },
+    {
+      "id": "CVE-1999-1554",
+      "description": "/usr/sbin/Mail on SGI IRIX 3.3 and 3.3.1 does not properly set the group ID to the group ID of the user who started Mail, which allows local users to read the mail of other users.",
+      "severity": "UNKNOWN",
+      "score": 0,
+      "source": "NVD"
+    },
+    {
+      "id": "CVE-1999-1197",
+      "description": "TIOCCONS in SunOS 4.1.1 does not properly check the permissions of a user who tries to redirect console output and input, which could allow a local user to gain privileges.",
+      "severity": "UNKNOWN",
+      "score": 0,
+      "source": "NVD"
+    },
+    {
+      "id": "CVE-1999-1115",
+      "description": "Vulnerability in the /etc/suid_exec program in HP Apollo Domain/OS sr10.2 and sr10.3 beta, related to the Korn Shell (ksh).",
+      "severity": "UNKNOWN",
+      "score": 0,
+      "source": "NVD"
+    },
+    {
+      "id": "CVE-1999-1258",
+      "description": "rpc.pwdauthd in SunOS 4.1.1 and earlier does not properly prevent remote access to the daemon, which allows remote attackers to obtain sensitive system information.",
+      "severity": "UNKNOWN",
+      "score": 0,
+      "source": "NVD"
+    },
+    {
+      "id": "CVE-1999-1438",
+      "description": "Vulnerability in /bin/mail in SunOS 4.1.1 and earlier allows local users to gain root privileges via certain command line arguments.",
+      "severity": "UNKNOWN",
+      "score": 0,
+      "source": "NVD"
+    },
+    {
+      "id": "CVE-1999-1211",
+      "description": "Vulnerability in in.telnetd in SunOS 4.1.1 and earlier allows local users to gain root privileges.",
+      "severity": "UNKNOWN",
+      "score": 0,
+      "source": "NVD"
+    },
+    {
+      "id": "CVE-1999-1212",
+      "description": "Vulnerability in in.rlogind in SunOS 4.0.3 and 4.0.3c allows local users to gain root privileges.",
+      "severity": "UNKNOWN",
+      "score": 0,
+      "source": "NVD"
+    },
+    {
+      "id": "CVE-2024-6387",
+      "severity": "CRITICAL",
+      "description": "OpenSSH Signal Handler Race Condition"
+    },
+    {
+      "id": "CVE-2024-2875",
+      "severity": "HIGH",
+      "description": "SQL Injection in Popular CMS"
+    },
+    {
+      "id": "CVE-2024-4762",
+      "severity": "MEDIUM",
+      "description": "XSS in JavaScript Library"
+    }
+  ],
+  "exploit_success_rate": {},
+  "learned_patterns": [],
+  "service_cache": {
+    "443": "HTTPS",
+    "80": "HTTP"
+  },
+  "exploits": [
+    {
+      "name": "Log4Shell JNDI Exploit",
+      "type": "RCE",
+      "platform": "Java"
+    },
+    {
+      "name": "Dirty Pipe Privilege Escalation",
+      "type": "PrivEsc",
+      "platform": "Linux"
+    },
+    {
+      "name": "ProxyLogon Exchange Exploit",
+      "type": "SSRF",
+      "platform": "Windows"
+    }
+  ],
+  "tools": [
+    {
+      "name": "vsftpd-backdoor-exploit",
+      "description": "Hands-on exploitation of the VSFTPD 2.3.4 backdoor vulnerability using Metasploit to gain shell acce",
+      "stars": 2,
+      "url": "https://github.com/Daniel1234mata/vsftpd-backdoor-exploit",
+      "source": "GitHub"
+    },
+    {
+      "name": "cyber-intel-hub",
+      "description": "A modern, open-source dashboard for real-time security intelligence, aggregating NVD vulnerabilities",
+      "stars": 0,
+      "url": "https://github.com/amirimmd/cyber-intel-hub",
+      "source": "GitHub"
+    },
+    {
+      "name": "DS-Lite-security",
+      "description": "DS-Lite infrastructure tools and attack toolkit to exploit DS-Lite vulnerabilities",
+      "stars": 0,
+      "url": "https://github.com/vafekt/DS-Lite-security",
+      "source": "GitHub"
+    },
+    {
+      "name": "Rebel-OtpBot-Twillo-Bypass-Paypal-2fa-80-Country-Usa",
+      "description": "OTP verification is widely used in 2FA, with tools like OTP bots and generators enabling automation.",
+      "stars": 35,
+      "url": "https://github.com/Tamzk/Rebel-OtpBot-Twillo-Bypass-Paypal-2fa-80-Country-Usa",
+      "source": "GitHub"
+    },
+    {
+      "name": "WinRAR-Exploit-Builder",
+      "description": "The WinRAR Exploit Builder is a C# project designed to create an exploit targeting a vulnerability i",
+      "stars": 3,
+      "url": "https://github.com/Watmekaon/WinRAR-Exploit-Builder",
+      "source": "GitHub"
+    },
+    {
+      "name": "vibe-vuln-scanner",
+      "description": "Scan web assets for exploitable vulnerabilities using real-time data from CISA KEV and the National ",
+      "stars": 1,
+      "url": "https://github.com/martinvleisure113/vibe-vuln-scanner",
+      "source": "GitHub"
+    },
+    {
+      "name": "copyfail-rs",
+      "description": "Exploit and detect CVE-2026-31431 vulnerabilities using a static binary that monitors system integri",
+      "stars": 0,
+      "url": "https://github.com/Liverwortenuresis371/copyfail-rs",
+      "source": "GitHub"
+    },
+    {
+      "name": "Exploit-Hub",
+      "description": "Collect CVE research, exploit POCs, and defensive guidance for authorized security testing and vulne",
+      "stars": 2,
+      "url": "https://github.com/Carsonregular365/Exploit-Hub",
+      "source": "GitHub"
+    },
+    {
+      "name": "portswigger-labs-writeups",
+      "description": "Writeups and practical exploitation of PortSwigger Web Security Academy labs including Access Contro",
+      "stars": 0,
+      "url": "https://github.com/varun-kumar-sec/portswigger-labs-writeups",
+      "source": "GitHub"
+    },
+    {
+      "name": "CVE-2026-2991",
+      "description": "Explore a PoC for CVE-2026-2991, an auth bypass in KiviCare 4.1.2 and earlier via the patient social",
+      "stars": 0,
+      "url": "https://github.com/Jumpthereness578/CVE-2026-2991",
+      "source": "GitHub"
+    }
+  ],
+  "last_updated": "2026-05-11T13:33:43.658700",
+  "success_rate": {
+    "Missing Security Headers": 0.5800000000000001,
+    "Outdated SSL/TLS": 0.5800000000000001,
+    "Directory Listing Enabled": 0.5800000000000001
+  }
+}
